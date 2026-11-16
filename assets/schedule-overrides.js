@@ -1,6 +1,6 @@
 (function (root) {
     'use strict';
-    const fields = ['day', 'weeks', 'pair', 'title', 'teacher', 'kind', 'room', 'place', 'note', 'start', 'end'];
+    const fields = ['day', 'weeks', 'pair', 'title', 'teacher', 'kind', 'room', 'place', 'note', 'start', 'end', 'url'];
     function validDate(value) {
         return /^\d{4}-\d{2}-\d{2}$/.test(value || '') && !Number.isNaN(Date.parse(value))
             && new Date(value).toISOString().slice(0, 10) === value;
@@ -63,6 +63,9 @@
                 if (patch[field] !== undefined && (typeof patch[field] !== 'string' || patch[field].length > 500)) {
                     throw new Error('Invalid permanent lesson text');
                 }
+            }
+            if (patch.url !== undefined && !/^\/notes\/[a-z0-9-]+\/$/.test(patch.url)) {
+                throw new Error('Invalid permanent lesson notes URL');
             }
             if (patch.title !== undefined && !patch.title.trim()) {
                 throw new Error('A lesson requires a title');

@@ -593,5 +593,55 @@
       "$a\\in\\mathbb Z_m$ обратим по умножению $\\iff\\gcd(a,m)=1$, где $m\\ge2$.",
       "$\\mathbb Z_m$ — поле $\\iff m$ — простое число."
     ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Неопределённый интеграл",
+    "id": "formulas-calculus-integrals",
+    "formulas": [
+      "$\\int f(x)dx=F(x)+C$, где $F\\prime=f$ на интервале.",
+      "$\\int f(ax+b)dx=F(ax+b)/a+C$; $a\\ne0$, $F\\prime=f$.",
+      "$\\int x^pdx=x^{p+1}/(p+1)+C$, $p\\ne-1$; на интервале определения.",
+      "$\\int dx/x=\\ln|x|+C$; $x\\ne0$ на одном интервале."
+    ],
+    "sources": [
+      "Первообразная и неопределённый интеграл",
+      "Непосредственное интегрирование и линейная замена"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Ядро, образ и ортогональное дополнение",
+    "id": "formulas-linear-algebra-kernel",
+    "formulas": [
+      "$\\dim V=\\dim\\ker\\varphi+\\dim\\operatorname{im}\\varphi$; $V$ конечномерно.",
+      "$V=A\\oplus A^\\perp$; $V$ — конечномерное евклидово пространство, $A$ — подпространство.",
+      "$\\operatorname{proj}_a b=(a,b)a/(a,a)$; $a\\ne0$."
+    ],
+    "sources": [
+      "Ядро и образ линейного отображения",
+      "Ортогональное дополнение",
+      "Скалярное произведение и ортогональность"
+    ]
+  },
+  {
+    "subject": "Физика",
+    "slug": "physics",
+    "title": "Работа и вращение",
+    "id": "formulas-physics-rotation",
+    "formulas": [
+      "$\\delta A=\\vec F\\cdot d\\vec r$; в потенциальном поле $\\delta A=-dW$, $\\vec F=-\\nabla W$.",
+      "$\\vec M=\\vec r\\times\\vec F$, $M=F\\ell$; $\\ell$ — плечо силы.",
+      "$I=\\sum_i m_i r_i^2=\\int r^2dm$; $r$ — расстояние до оси.",
+      "$\\omega=2\\pi/T=2\\pi\\nu$ при равномерном вращении; $v=R\\omega$, $a_\\tau=R\\beta$.",
+      "$M=I\\beta$, $L=I\\omega$, $E_k=I\\omega^2/2$; фиксированная ось и постоянное $I$."
+    ],
+    "sources": [
+      "Работа и потенциальная энергия",
+      "Момент силы и момент инерции",
+      "Кинематика и динамика вращения"
+    ]
   }
 ]

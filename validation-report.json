@@ -13,7 +13,7 @@
     {
       "title": "Линал",
       "slug": "linear-algebra",
-      "topics": 24
+      "topics": 31
     },
     {
       "title": "Совр технологии",
@@ -33,7 +33,7 @@
     {
       "title": "Матанализ",
       "slug": "calculus",
-      "topics": 32
+      "topics": 42
     },
     {
       "title": "Информатика",
@@ -43,7 +43,12 @@
     {
       "title": "Физика",
       "slug": "physics",
-      "topics": 10
+      "topics": 14
+    },
+    {
+      "title": "Право",
+      "slug": "law",
+      "topics": 6
     }
   ],
   "utilityPages": [
@@ -57,6 +62,7 @@
     "textbooks",
     "curriculum",
     "exams",
+    "exams/calculus-microsession-1",
     "bookmarks",
     "settings",
     "tools",
@@ -76,14 +82,14 @@
     "tools/venn",
     "tools/relations"
   ],
-  "searchSections": 847,
-  "mathCount": 8163,
+  "searchSections": 935,
+  "mathCount": 10485,
   "mathErrors": [],
-  "studyTopics": 148,
-  "referenceEntries": 167,
-  "formulaGroups": 35,
-  "questions": 401,
-  "practiceTasks": 966,
+  "studyTopics": 175,
+  "referenceEntries": 179,
+  "formulaGroups": 38,
+  "questions": 435,
+  "practiceTasks": 1022,
   "practiceTypes": [
     "multi",
     "matching",

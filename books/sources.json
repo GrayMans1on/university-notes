@@ -212,6 +212,234 @@
           "sha256": "f965b54f6225e58e5bf096a6a942fe67a511141e4c594936ebc09a05c7892557"
         }
       ]
+    },
+    {
+      "id": "demidovich-2005",
+      "fileName": "demidovich-2005.pdf",
+      "size": 5684350,
+      "sha256": "2d3b8321802228314b9a29f962e9b7896928309e603c9c5a4ebe436c49285220",
+      "parts": [
+        {
+          "path": "books/source/demidovich-2005/000.bin",
+          "size": 131072,
+          "sha256": "d2c362bf55b099df009ff11bfcc7f114d0f605b7ad0c9566ea3e547ae154c745"
+        },
+        {
+          "path": "books/source/demidovich-2005/001.bin",
+          "size": 131072,
+          "sha256": "b3260d5d7961f050a3721a8ba14cc0b51b5db9fa50ff5212ffcb8eec9f1a9b75"
+        },
+        {
+          "path": "books/source/demidovich-2005/002.bin",
+          "size": 131072,
+          "sha256": "9f55e81d7319abdda6e0d0dd5d3f896433aff7c122ab3ed7df5deb6d85b4c771"
+        },
+        {
+          "path": "books/source/demidovich-2005/003.bin",
+          "size": 131072,
+          "sha256": "614d94eb3241eeb83abf2a6efbc063a2aa791dee6d16019f1d58c59f589bd1e8"
+        },
+        {
+          "path": "books/source/demidovich-2005/004.bin",
+          "size": 131072,
+          "sha256": "4dcceef4bf11bf0cf66e3b20e4475ea07886a859d3b5c6b3762a8e1daec72cf8"
+        },
+        {
+          "path": "books/source/demidovich-2005/005.bin",
+          "size": 131072,
+          "sha256": "e859e580ef7e017f205b2d274dda8ab7fd49fa8ea2662477dc114f6f32ab1716"
+        },
+        {
+          "path": "books/source/demidovich-2005/006.bin",
+          "size": 131072,
+          "sha256": "2cf615f3c3a7d9790019dea12d5ef6bd89b35259b6455c8991a60fd73d589e44"
+        },
+        {
+          "path": "books/source/demidovich-2005/007.bin",
+          "size": 131072,
+          "sha256": "ff8b37b830f40a316419c0a301e36fe4ddb854c21c4908b5af599a3dbbd4f01c"
+        },
+        {
+          "path": "books/source/demidovich-2005/008.bin",
+          "size": 131072,
+          "sha256": "b3347c708ff5a5e0c08252598ca1e1d7a4be473d5278172a5c38de260ba25415"
+        },
+        {
+          "path": "books/source/demidovich-2005/009.bin",
+          "size": 131072,
+          "sha256": "d838116b7d449e34e0d22326fc3363ed5e620f1c4b5178bd6f8efbd0cbfca70d"
+        },
+        {
+          "path": "books/source/demidovich-2005/010.bin",
+          "size": 131072,
+          "sha256": "10a88d5510b769b6328f289bbc5d7e3247b49f77046ce2051d43ba8b9b1d38fc"
+        },
+        {
+          "path": "books/source/demidovich-2005/011.bin",
+          "size": 131072,
+          "sha256": "88151ccf055d762115e307bf0ef41e2c374755a4eeb4a8ed2162f15457529846"
+        },
+        {
+          "path": "books/source/demidovich-2005/012.bin",
+          "size": 131072,
+          "sha256": "f30f275a1c166ab250edfed6c04d150f37c4a2239c61757bd5aa0c6287ab977a"
+        },
+        {
+          "path": "books/source/demidovich-2005/013.bin",
+          "size": 131072,
+          "sha256": "f6f538467cf3b87f20572f4507313f30f967c0c02a0a9c6d126bc667cefb10e6"
+        },
+        {
+          "path": "books/source/demidovich-2005/014.bin",
+          "size": 131072,
+          "sha256": "9b54d81951c74a21cfa67e894bcbce6b57c95831f5d41b752d0999a8bc6b53aa"
+        },
+        {
+          "path": "books/source/demidovich-2005/015.bin",
+          "size": 131072,
+          "sha256": "b99beb693dad1e90cb94f09c0cf5228bca26f277a59a270a2d753b367e0ebe3d"
+        },
+        {
+          "path": "books/source/demidovich-2005/016.bin",
+          "size": 131072,
+          "sha256": "972314e9e55f0f89c1a3c784411c113115dc093ec1fff59404bfe81afdadd642"
+        },
+        {
+          "path": "books/source/demidovich-2005/017.bin",
+          "size": 131072,
+          "sha256": "4ca119899ad4dd5babccea8082d150ab974ca83ff1ad2ecd5fd53fbb78ab277a"
+        },
+        {
+          "path": "books/source/demidovich-2005/018.bin",
+          "size": 131072,
+          "sha256": "0c559e77570fd8db5a54df9681222320fe8632af6b30b58c41b70ee1fa7348af"
+        },
+        {
+          "path": "books/source/demidovich-2005/019.bin",
+          "size": 131072,
+          "sha256": "e58dc810bb09681a8a54bc3d3b467cfa551907c34a4633e198456f0e013bc784"
+        },
+        {
+          "path": "books/source/demidovich-2005/020.bin",
+          "size": 131072,
+          "sha256": "b7229f7f6a21929476c34d6ccb243d129521309fed25b33d2f194a4a7d42b658"
+        },
+        {
+          "path": "books/source/demidovich-2005/021.bin",
+          "size": 131072,
+          "sha256": "7c3146b4bd9ad270aeb7d839f2ff0da7c8ad65b2ce4fb817b3323a91da177b46"
+        },
+        {
+          "path": "books/source/demidovich-2005/022.bin",
+          "size": 131072,
+          "sha256": "a7af73192dd01a217183625f345b10e4641444741ba9fb1ae5ef61f14abd5ef1"
+        },
+        {
+          "path": "books/source/demidovich-2005/023.bin",
+          "size": 131072,
+          "sha256": "8d96736848e1acdf71f0a9ffcd8c8594ba5d162eaa0639fcc38e6d06dcbe72e2"
+        },
+        {
+          "path": "books/source/demidovich-2005/024.bin",
+          "size": 131072,
+          "sha256": "8188633d998e9c8d1149c7609973527bfff4c9cf4e7c6453bef374e1ffcacb83"
+        },
+        {
+          "path": "books/source/demidovich-2005/025.bin",
+          "size": 131072,
+          "sha256": "52291c24af5f3fd67661e59c3167366916b083e2096534304c8c680fedf627fe"
+        },
+        {
+          "path": "books/source/demidovich-2005/026.bin",
+          "size": 131072,
+          "sha256": "025a5717bc633c4cbd157abb1aa5c7f5cd150dc973aac50a2bdd5caf869037d3"
+        },
+        {
+          "path": "books/source/demidovich-2005/027.bin",
+          "size": 131072,
+          "sha256": "fd30e708cff975752e50af79388469e84b1acfce898c1e6a148dfb74d8102645"
+        },
+        {
+          "path": "books/source/demidovich-2005/028.bin",
+          "size": 131072,
+          "sha256": "89990765e1a8dfa3de055aa9173ffe9f84c6e28314bb2044808f7e3ccff36efc"
+        },
+        {
+          "path": "books/source/demidovich-2005/029.bin",
+          "size": 131072,
+          "sha256": "3614459d5b5b88d43bf5f286b363c8d49924f152851e8fc3f0c27c25609fb6fc"
+        },
+        {
+          "path": "books/source/demidovich-2005/030.bin",
+          "size": 131072,
+          "sha256": "8bac47150d3453834a2818b8a5e9234b7fed5df2981049246edea193a582ced6"
+        },
+        {
+          "path": "books/source/demidovich-2005/031.bin",
+          "size": 131072,
+          "sha256": "e4143575c2f54a0ef5df51cb0185433bc33c3408163c1d4cac598151d5862e79"
+        },
+        {
+          "path": "books/source/demidovich-2005/032.bin",
+          "size": 131072,
+          "sha256": "609686a5cadff65ef387c2c691a54961d8ce15c962ca88e07ecbf75710ce1a4f"
+        },
+        {
+          "path": "books/source/demidovich-2005/033.bin",
+          "size": 131072,
+          "sha256": "990f99e65884e9572237157cf19e6d34954d83cc324d0b3a6b149efb9161a545"
+        },
+        {
+          "path": "books/source/demidovich-2005/034.bin",
+          "size": 131072,
+          "sha256": "eb9a4c881fef40519a9a893d3d342b16326a78717759b5584e6437ff8fd43cd4"
+        },
+        {
+          "path": "books/source/demidovich-2005/035.bin",
+          "size": 131072,
+          "sha256": "e1e9f694fd9c5b1923be4dfba70c590df74650bba31e062e64b58a3c5366596a"
+        },
+        {
+          "path": "books/source/demidovich-2005/036.bin",
+          "size": 131072,
+          "sha256": "88dfbed0e5f71000182534d2afb2b401973b4e59a9f14ca722386b92940fa2db"
+        },
+        {
+          "path": "books/source/demidovich-2005/037.bin",
+          "size": 131072,
+          "sha256": "b216db5d935b27f0c3eb659584aca79985640e8bd5e530ce28c36b01498c3b4e"
+        },
+        {
+          "path": "books/source/demidovich-2005/038.bin",
+          "size": 131072,
+          "sha256": "5ad766ee1f7f85bdc9451e0f2111f1ac08b921b5da6eff92b23932bc3e137d8d"
+        },
+        {
+          "path": "books/source/demidovich-2005/039.bin",
+          "size": 131072,
+          "sha256": "2be39e44b3d45a524a1363d5af00dd8f718c7400875395f768f0ee6245b28cf1"
+        },
+        {
+          "path": "books/source/demidovich-2005/040.bin",
+          "size": 131072,
+          "sha256": "ca8971602d0803b97697bf6fa1f565261f93bd44471f22d3886522561d612134"
+        },
+        {
+          "path": "books/source/demidovich-2005/041.bin",
+          "size": 131072,
+          "sha256": "187e3ec7ac0f894492c8eae824a11c977d41b8025959c630cf71d03719c31e32"
+        },
+        {
+          "path": "books/source/demidovich-2005/042.bin",
+          "size": 131072,
+          "sha256": "e319cc44bea5f7bc133115368ffce77e44d4b682d308d17c6d96d995023f7ca5"
+        },
+        {
+          "path": "books/source/demidovich-2005/043.bin",
+          "size": 48254,
+          "sha256": "0f6e532ee7305e4fc30496e7a1a81b530f61d0994b1136c061c7428f7edb383e"
+        }
+      ]
     }
   ]
 }

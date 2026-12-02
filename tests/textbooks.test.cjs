@@ -8,7 +8,7 @@ const { JSDOM } = require('jsdom');
     const dom = new JSDOM(html, { url: 'https://study.local/textbooks/', runScripts: 'outside-only' });
     const w = dom.window;
     const books = JSON.parse(w.document.getElementById('textbook-data').textContent).books;
-    assert.equal(books.length, 4);
+    assert.equal(books.length, 5);
     let downloaded = null;
     let opened = null;
     let saved = false;
@@ -20,7 +20,7 @@ const { JSDOM } = require('jsdom');
     Object.defineProperty(w.document, 'currentScript', { value: { src: 'https://study.local/assets/textbooks.js' } });
     w.eval(fs.readFileSync('assets/textbooks.js', 'utf8'));
     assert.equal(downloaded, null, 'No automatic downloads');
-    assert.equal(w.document.querySelectorAll('.textbook-online').length, 4);
+    assert.equal(w.document.querySelectorAll('.textbook-online').length, 5);
     for (const book of books) {
         const card = w.document.querySelector('[data-book-id="' + book.id + '"]');
         assert.ok(card.textContent.includes(book.author));

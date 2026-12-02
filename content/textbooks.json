@@ -40,6 +40,16 @@
       "url": "https://graymans1on.github.io/university-notes/books/infotech.pdf?v=149c4703255abb9aef5a17099fcb0cf3bfb187e5ac2a141de580308aa1ac01b4",
       "size": 119354091,
       "sha256": "149c4703255abb9aef5a17099fcb0cf3bfb187e5ac2a141de580308aa1ac01b4"
+    },
+    {
+      "id": "demidovich-2005",
+      "title": "Сборник задач и упражнений по математическому анализу",
+      "author": "Б. П. Демидович",
+      "subject": "Математический анализ",
+      "pages": 561,
+      "url": "https://graymans1on.github.io/university-notes/books/demidovich-2005.pdf?v=2d3b8321802228314b9a29f962e9b7896928309e603c9c5a4ebe436c49285220",
+      "size": 5684350,
+      "sha256": "2d3b8321802228314b9a29f962e9b7896928309e603c9c5a4ebe436c49285220"
     }
   ]
 }

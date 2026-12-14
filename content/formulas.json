@@ -673,5 +673,44 @@
       "Формула и ряд Тейлора",
       "Выпуклость и вогнутость функции"
     ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Интегрирование по частям и рациональные дроби",
+    "id": "formulas-calculus-dec14-parts",
+    "formulas": [
+      "$\\int u\\,dv=uv-\\int v\\,du$ при дифференцируемых $u,v$.",
+      "$\\int dx/(x-a)=\\ln|x-a|+C$ на промежутке $x\\ne a$."
+    ],
+    "sources": [
+      "Интегрирование по частям и замена переменной",
+      "Рациональные функции: деление и простые дроби"
+    ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Интеграл Римана",
+    "id": "formulas-calculus-dec14-riemann",
+    "formulas": [
+      "$\\int_a^b f(x)\\,dx=\\lim_{\\lambda\\to0}\\sum_i f(\\xi_i)\\Delta x_i$ при существовании предела для любых отмеченных точек.",
+      "$s_\\tau(f)=\\sum_i m_i\\Delta x_i\\le S(f;\\tau,\\xi)\\le\\sum_i M_i\\Delta x_i=S_\\tau(f)$."
+    ],
+    "sources": [
+      "Интегральные суммы и определение интеграла Римана"
+    ]
+  },
+  {
+    "subject": "Дискретка",
+    "slug": "discrete-math",
+    "title": "Матрица смежности и маршруты",
+    "id": "formulas-discrete-dec14-walks",
+    "formulas": [
+      "$(A^m)_{ij}$ — число маршрутов длины $m$ из $i$ в $j$ при $m\\ge1$."
+    ],
+    "sources": [
+      "Матрица смежности и число маршрутов"
+    ]
   }
 ]

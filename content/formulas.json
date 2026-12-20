@@ -712,5 +712,147 @@
     "sources": [
       "Матрица смежности и число маршрутов"
     ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Тригонометрические интегралы",
+    "id": "formulas-dec20-1",
+    "formulas": [
+      "$\\cos^2x=(1+\\cos2x)/2$.",
+      "$\\sin^2x=(1-\\cos2x)/2$.",
+      "$\\cos x\\cos y=(\\cos(x+y)+\\cos(x-y))/2$."
+    ],
+    "sources": [
+      "Интегрирование тригонометрических функций"
+    ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Рационализация корней",
+    "id": "formulas-dec20-2",
+    "formulas": [
+      "$x=\\varphi(t)$, $dx=\\varphi\\prime(t)dt$."
+    ],
+    "sources": [
+      "Замена переменной при интегрировании иррациональностей"
+    ]
+  },
+  {
+    "subject": "Матанализ",
+    "slug": "calculus",
+    "title": "Замена в определённом интеграле",
+    "id": "formulas-dec20-3",
+    "formulas": [
+      "$\\int_a^b f(x)dx=\\int_A^B f(\\varphi(t))\\varphi\\prime(t)dt$, $\\varphi(A)=a$, $\\varphi(B)=b$."
+    ],
+    "sources": [
+      "Замена переменной в определённом интеграле"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Плоскость",
+    "id": "formulas-dec20-4",
+    "formulas": [
+      "$ax+by+cz+d=0$, $n=(a,b,c)\\ne0$.",
+      "$d(M,\\alpha)=|ax_0+by_0+cz_0+d|/\\sqrt{a^2+b^2+c^2}$."
+    ],
+    "sources": [
+      "Плоскость в пространстве"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Пространственная прямая",
+    "id": "formulas-dec20-5",
+    "formulas": [
+      "$p=[n_1,n_2]$.",
+      "$d(l_1,l_2)=|(w,[p_1,p_2])|/|[p_1,p_2]|$ при $[p_1,p_2]\\ne0$.",
+      "$\\sin\\varphi=|(n,p)|/(|n||p|)$ — угол прямой и плоскости."
+    ],
+    "sources": [
+      "Прямая в пространстве"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Эллипс",
+    "id": "formulas-dec20-6",
+    "formulas": [
+      "$MF_1+MF_2=2a$, $b^2=a^2-c^2$, $e=c/a$.",
+      "$x^2/a^2+y^2/b^2=1$."
+    ],
+    "sources": [
+      "Эллипс и его свойства"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Гипербола",
+    "id": "formulas-dec20-7",
+    "formulas": [
+      "$|MF_1-MF_2|=2a$, $c^2=a^2+b^2$, $e=c/a>1$.",
+      "$x^2/a^2-y^2/b^2=1$, $y=\\pm bx/a$."
+    ],
+    "sources": [
+      "Гипербола и её асимптоты"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Парабола",
+    "id": "formulas-dec20-8",
+    "formulas": [
+      "$y^2=2px$, $F=(p/2,0)$, $l:x=-p/2$, $e=1$."
+    ],
+    "sources": [
+      "Парабола и её свойства"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Полярные координаты",
+    "id": "formulas-dec20-9",
+    "formulas": [
+      "$x=r\\cos\\varphi$, $y=r\\sin\\varphi$.",
+      "$r=p/(1\\pm e\\cos\\varphi)$ на допустимых углах."
+    ],
+    "sources": [
+      "Полярные координаты и уравнения коник"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Кривые второго порядка",
+    "id": "formulas-dec20-10",
+    "formulas": [
+      "$X^TAX+gX+a_{33}=0$, $A=A^T$."
+    ],
+    "sources": [
+      "Приведение кривых второго порядка к каноническому виду"
+    ]
+  },
+  {
+    "subject": "Линал",
+    "slug": "linear-algebra",
+    "title": "Поверхности второго порядка",
+    "id": "formulas-dec20-11",
+    "formulas": [
+      "$x^2/a^2+y^2/b^2+z^2/c^2=1$ — эллипсоид.",
+      "$x^2/a^2+y^2/b^2-z^2/c^2=0$ — конус.",
+      "$x^2/a^2-y^2/b^2=z$ — гиперболический параболоид."
+    ],
+    "sources": [
+      "Поверхности второго порядка: пятнадцать типов"
+    ]
   }
 ]
